@@ -1,0 +1,82 @@
+.admin-navbar {
+  background-color: #1a202c; /* Tailwind's gray-900 */
+  color: white;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.admin-navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.admin-navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.admin-logo {
+  font-size: 1.25rem;
+  font-weight: bold;
+  white-space: nowrap;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #a0aec0; /* Tailwind's gray-400 */
+}
+
+.logout {
+  color: #f87171; /* Tailwind's red-400 */
+}
+
+.logout:hover {
+  color: white;
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+.profile-icon {
+  color: white;
+  text-decoration: none;
+}
+
+.profile-icon:hover {
+  color: #a0aec0;
+}
+
+/* Responsive: show menu toggle button on small screens */
+@media (max-width: 1024px) {
+  .menu-toggle {
+    display: block;
+  }
+}
